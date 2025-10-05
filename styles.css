@@ -1,0 +1,200 @@
+
+@import url('https://fonts.google.com/specimen/Inter');
+
+body {
+    background-color: white;
+    padding: 100px 200px;
+    font-family: inter;
+    color: rgb(9, 5, 62);
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+
+.header {
+    display: block;
+    margin-bottom: 80px;
+}
+
+.header p:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+.header p1 {
+    float: left;
+    font-size: 40px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif
+}
+
+.header p {
+    float: right;
+    margin: 0px 30px;
+}
+
+.sections {
+    display: flex;
+    gap: 20px;
+    margin: auto;
+}
+
+.left-section {
+    width: 80%;
+    /* border: 1px solid green; */
+    height: fit-content;
+}
+
+.image img {
+    width: 100%;
+    height: 300px;
+}
+
+.writing {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.writing h1 {
+    width: 45%;
+    font-size: 50px;
+    font-weight: 800;
+    padding: 0;
+}
+
+.writing span {
+    width: 50%;
+}
+
+.writing span p {
+    line-height: 30px;
+    margin-bottom: 40px;
+}
+
+.writing p1 {
+    background-color: hsl(5, 85%, 63%);
+    padding: 15px 30px;
+    font-weight: 800;
+    font-size: smaller;
+    letter-spacing: 2px;
+    margin-top: 50px;
+}
+
+.writing p1:hover {
+    background: red;
+    cursor: pointer;
+}
+
+.right-section {
+    background-color: hsl(240, 100%, 5%);
+    color: rgb(234, 233, 245);
+    padding: 10px 30px;
+    line-height: 20px;
+    width: 33%;
+    height: fit-content;
+}
+
+.right-section h3 {
+    margin-top: 40px;
+}
+
+.right-section p {
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgb(193, 175, 239);
+    color: rgb(216, 216, 250);
+
+}
+
+
+.right-section p:nth-last-child(1) {
+    border: none;
+    padding-bottom: 0;
+}
+
+.right-section h1 {
+    margin-top: 40px;
+}
+
+.boxes {
+    display: flex;
+    margin: 40px 0;
+    gap: 20px;
+}
+
+.box {
+    display: flex;
+    width: 33%;
+    gap: 20px;
+    /* border: 2px solid black; */
+    line-height: 20px;
+}
+
+.box img {
+    height: 100%;
+    width: 100px;
+}
+
+.box h1 {
+    color: rgb(246, 111, 111);
+}
+
+.box h3 {
+    font-weight: 800;
+}
+
+
+@media (max-width: 680px) {
+    body {
+        padding: 10px;
+    }
+
+    .sections {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .right-section, .left-section {
+        width: 100%;
+    }
+
+    .writing {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .writing h1  {
+        width: 100%;
+    }
+
+    .writing span {
+        width: 100%;
+    }
+
+    .left-section {
+        height: fit-content;
+        padding: 15px 0;
+    }
+
+    .right-section {
+        width: 86%;
+    }
+
+    .boxes {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .box {
+        width: 100%;
+        align-items: center;
+    }
+
+    .box img {
+        width: 100px;
+        height: 120px;
+    }
+
+}
